@@ -5,7 +5,23 @@ export const salonContact = {
   phoneWhatsApp: "9511692126",
   whatsappUrl: "https://wa.me/9511692126",
   email: "hola@salonrouges.com",
+  address: "Av. Cto. 1 Nte. 209, El Rosario, 71323 Oaxaca de Juárez, Oax.",
+  addressShort: "Av. Cto. 1 Nte. 209, El Rosario",
+  addressCity: "Oaxaca de Juárez, Oax.",
+  /** Coordenadas exactas de Salón Rouge's en Google Maps */
+  lat: 17.04743466437229,
+  lng: -96.69211634690163,
 } as const;
+
+const mapsCoords = `${salonContact.lat},${salonContact.lng}`;
+
+/** Enlace para abrir la ubicación exacta en Google Maps. */
+export const salonMapsUrl =
+  `https://www.google.com/maps/search/?api=1&query=${mapsCoords}` as const;
+
+/** iframe embed centrado en las coordenadas del salón (sin API key). */
+export const salonMapsEmbedUrl =
+  `https://www.google.com/maps?q=${mapsCoords}&z=17&hl=es&output=embed` as const;
 
 /** Redes sociales del salón — agregar URLs aquí cuando estén disponibles. */
 export const salonSocial = {

@@ -3,14 +3,20 @@
  * Al enviar el formulario abre WhatsApp con los datos del cliente.
  */
 import { useEffect, useState } from "react";
-import { Clock, MapPin, Phone, Mail } from "lucide-react";
+import { Clock, MapPin, Phone, Mail, ExternalLink } from "lucide-react";
 import { schedule, services } from "@/data/services";
-import { buildBookingWhatsAppUrl, salonContact } from "@/data/site-contact";
+import {
+  buildBookingWhatsAppUrl,
+  salonContact,
+  salonMapsEmbedUrl,
+  salonMapsUrl,
+} from "@/data/site-contact";
 import { useReveal } from "@/hooks/use-reveal";
 
 export function ScheduleContact() {
   const leftRef = useReveal<HTMLDivElement>();
   const rightRef = useReveal<HTMLDivElement>();
+  const mapRef = useReveal<HTMLDivElement>();
   const [serviceDefault, setServiceDefault] = useState("");
 
   // Si llegan desde un enlace ?servicio=cortes#reservar, prellenamos el campo
@@ -162,11 +168,56 @@ export function ScheduleContact() {
               <Mail size={16} className="shrink-0 text-rouge" />
               <span className="truncate">{salonContact.email}</span>
             </a>
-            <p className="inline-flex items-center gap-2.5 sm:gap-3 sm:basis-full">
-              <MapPin size={16} className="shrink-0 text-rouge" />
-              Visítanos en nuestro estudio
+            <a
+              href={salonMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-start gap-2.5 hover:text-rouge sm:gap-3 sm:basis-full"
+            >
+              <MapPin size={16} className="mt-0.5 shrink-0 text-rouge" />
+              <span className="leading-snug">{salonContact.address}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Ubicación + Google Maps */}
+      <div
+        id="ubicacion"
+        ref={mapRef}
+        className="reveal mx-auto mt-16 max-w-6xl scroll-mt-24 px-5 sm:mt-20 sm:px-6 lg:px-10"
+      >
+        <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:mb-10 sm:flex-row sm:items-end">
+          <div>
+            <p className="divider-gold !text-gold">Ubicación</p>
+            <h3 className="mt-4 font-display text-2xl font-light text-ivory sm:text-3xl">
+              Visítanos en{" "}
+              <span className="italic text-gold">nuestro estudio</span>
+            </h3>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ivory/75">
+              {salonContact.address}
             </p>
           </div>
+          <a
+            href={salonMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-ivory/30 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] text-ivory transition-all hover:border-gold hover:text-gold"
+          >
+            Abrir en Maps
+            <ExternalLink size={14} />
+          </a>
+        </div>
+
+        <div className="overflow-hidden rounded-[1.75rem] border border-ivory/15 shadow-elegant">
+          <iframe
+            title="Ubicación de Salon Rouge's en Google Maps"
+            src={salonMapsEmbedUrl}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+            className="h-[280px] w-full border-0 sm:h-[360px] md:h-[420px]"
+          />
         </div>
       </div>
     </section>

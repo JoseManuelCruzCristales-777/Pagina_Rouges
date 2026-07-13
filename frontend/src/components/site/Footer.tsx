@@ -2,10 +2,14 @@
  * Pie de página, botón flotante de WhatsApp y CTA sticky en móvil.
  * Tres exportaciones usadas en la página de inicio.
  */
-import { MessageCircle } from "lucide-react";
+import { MapPin, MessageCircle } from "lucide-react";
 import { SocialLinks } from "@/components/site/SocialLinks";
 import { defaultSiteMedia } from "@/data/site-media";
-import { getWhatsAppUrlForService } from "@/data/site-contact";
+import {
+  getWhatsAppUrlForService,
+  salonContact,
+  salonMapsUrl,
+} from "@/data/site-contact";
 
 /** Footer principal con logo, enlaces de navegación y redes sociales. */
 export function Footer() {
@@ -33,6 +37,7 @@ export function Footer() {
             <li><a href="#productos" className="hover:text-gold">Productos</a></li>
             <li><a href="#nosotros" className="hover:text-gold">Sobre Nosotros</a></li>
             <li><a href="#horarios" className="hover:text-gold">Horarios</a></li>
+            <li><a href="#ubicacion" className="hover:text-gold">Ubicación</a></li>
             <li><a href="#reservar" className="hover:text-gold">Agendar Cita</a></li>
             <li><a href="#admin" className="hover:text-gold">Admin Login</a></li>
           </ul>
@@ -41,7 +46,20 @@ export function Footer() {
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-gold">Síguenos</p>
           <SocialLinks variant="footer" className="mt-5" />
-          <p className="mt-6 text-sm text-ivory/70">
+          <a
+            href={salonMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 flex items-start gap-2.5 text-sm leading-snug text-ivory/70 transition-colors hover:text-gold"
+          >
+            <MapPin size={15} className="mt-0.5 shrink-0 text-gold" />
+            <span>
+              {salonContact.addressShort}
+              <br />
+              {salonContact.addressCity}
+            </span>
+          </a>
+          <p className="mt-4 text-sm text-ivory/70">
             Lun–Vie 11am–8pm · Sáb 11am–9pm
           </p>
         </div>
