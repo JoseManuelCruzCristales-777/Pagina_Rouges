@@ -36,6 +36,14 @@ const serviceWhatsAppMessages: Record<string, string> = {
     "Hola, me gustaría agendar una cita para *Diseños de Color* en Salon Rouge's. ¿Tienen disponibilidad?",
   cortes:
     "Hola, me gustaría agendar una cita para un *Corte* en Salon Rouge's. ¿Tienen disponibilidad?",
+  "cortes-caballero":
+    "Hola, me gustaría agendar una cita para un *Corte de Caballero* en Salon Rouge's. ¿Tienen disponibilidad?",
+  "peinado-maquillaje":
+    "Hola, me gustaría agendar *Peinado y Maquillaje* para una ocasión especial en Salon Rouge's. ¿Tienen disponibilidad?",
+  cejas:
+    "Hola, me gustaría agendar *Diseño de Cejas* en Salon Rouge's. ¿Tienen disponibilidad?",
+  "lifting-pestanas":
+    "Hola, me gustaría agendar *Lifting de Pestañas* en Salon Rouge's. ¿Tienen disponibilidad?",
   unas:
     "Hola, me gustaría agendar una cita para servicio de *Uñas* en Salon Rouge's. ¿Tienen disponibilidad?",
   depilaciones:

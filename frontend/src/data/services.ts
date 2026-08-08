@@ -9,6 +9,10 @@ import colorImg from "@/assets/service-color.png";
 import cutsImg from "@/assets/service-cuts.jpg";
 import nailsImg from "@/assets/service-nails.png";
 import waxingImg from "@/assets/service-waxing.jpg";
+import peinadoImg from "@/assets/service-peinado-maquillaje.jpg";
+import caballeroImg from "@/assets/service-cortes-caballero.jpg";
+import cejasImg from "@/assets/service-microblading.jpg";
+import pestanasImg from "@/assets/service-lifting-pestanas.jpg";
 
 /** Modelo de un servicio ofrecido en el salón. */
 export type Service = {
@@ -16,7 +20,7 @@ export type Service = {
   name: string;
   description: string;
   image: string;
-  featured?: boolean; // Destaca visualmente en la grilla (ocupa más espacio)
+  featured?: boolean;
   duration?: string;
   priceFrom?: string;
 };
@@ -38,6 +42,38 @@ export const services: Service[] = [
       "Cortes a medida que realzan tu estilo, textura y forma de rostro. Asesoría personalizada incluida.",
     image: cutsImg,
     duration: "15–30 min",
+  },
+  {
+    id: "cortes-caballero",
+    name: "Cortes de Caballero",
+    description:
+      "Cortes masculinos clásicos y actuales, con acabado limpio y asesoría según tu estilo y tipo de cabello.",
+    image: caballeroImg,
+    duration: "20–40 min",
+  },
+  {
+    id: "peinado-maquillaje",
+    name: "Peinado y Maquillaje",
+    description:
+      "Peinados y maquillaje para toda ocasión: eventos, graduaciones, bodas y sesiones especiales con acabado profesional.",
+    image: peinadoImg,
+    duration: "60–120 min",
+  },
+  {
+    id: "cejas",
+    name: "Diseño de Cejas",
+    description:
+      "Diseño y perfilado de cejas adaptado a tu rostro, para un marco natural, limpio y armonioso.",
+    image: cejasImg,
+    duration: "20–40 min",
+  },
+  {
+    id: "lifting-pestanas",
+    name: "Lifting de Pestañas",
+    description:
+      "Lifting que curva y realza tus pestañas naturales, aportando apertura de mirada sin extensiones.",
+    image: pestanasImg,
+    duration: "45–75 min",
   },
   {
     id: "unas",

@@ -5,7 +5,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import portada2 from "@/assets/portada2.png";
-import portada3 from "@/assets/portada3.JPEG";
+import portada3 from "@/assets/portada3.jpeg";
 import heroImg from "@/assets/hero-salon.png";
 import { cn } from "@/lib/utils";
 

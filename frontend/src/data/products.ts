@@ -36,7 +36,7 @@ export const salonProducts: SalonProduct[] = [
     title: "Línea de Tratamientos Profesionales",
     description:
       "Mascarillas, shampoos y reconstructor platino con queratina vegetal para reparar, nutrir y devolver brillo de salón.",
-    highlights: ["Ricostruttore Platino", "Maschera di Argan", "Maschera Ialuronico"],
+    highlights: ["Ricostruttore Platino", "Maschera di Argan", "Maschera hialurónico"],
     image: avvynaTratamientos,
   },
   {
@@ -46,7 +46,7 @@ export const salonProducts: SalonProduct[] = [
     title: "Sprays & Tratamientos Bifásicos",
     description:
       "Fórmulas ligeras de acabado inmediato: alisado, hidratación y protección con aceite de argán, goji e ácido hialurónico.",
-    highlights: ["Liss di Lino", "Bifásico di Argan", "Bifásico Ialuronico"],
+    highlights: ["Liss di Lino", "Bifásico di Argan", "Bifásico hialurónico"],
     image: avvynaSprays,
   },
   {
@@ -66,7 +66,7 @@ export const salonProducts: SalonProduct[] = [
     title: "Hidratación & Cabello Rizado",
     description:
       "Tratamientos con colágeno, keratina y extractos naturales para rizos definidos, suaves y con movimiento.",
-    highlights: ["Maschera Ialuronico", "Mask Avo Curly", "Colágeno & Keratina"],
+    highlights: ["Maschera hialurónico", "Mask Avo Curly", "Colágeno & Keratina"],
     image: avvynaAnqoos,
   },
   {
