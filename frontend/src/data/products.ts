@@ -6,10 +6,13 @@ import avvynaTratamientos from "@/assets/productos/avvyna-tratamientos.jpg";
 import avvynaSprays from "@/assets/productos/avvyna-sprays.jpg";
 import avvynaPigmentos from "@/assets/productos/avvyna-pigmentos.jpg";
 import avvynaAnqoos from "@/assets/productos/avvyna-anqoos.jpg";
-import ilSaloneAvvyna from "@/assets/productos/il-salone-avvyna.jpg";
 import elBarbaro from "@/assets/productos/el-barbaro.jpg";
+import pravanaTintes from "@/assets/productos/pravana-tintes.jpg";
+import tecItalyHidratacion from "@/assets/productos/tec-italy-hidratacion.jpg";
+import tecItalyAceite from "@/assets/productos/tec-italy-aceite.jpg";
+import tecItalySilkSystem from "@/assets/productos/tec-italy-silk-system.jpg";
 
-export type ProductBrand = "avvyna" | "il-salone" | "el-barbaro";
+export type ProductBrand = "avvyna" | "pravana" | "tec-italy" | "el-barbaro";
 
 export type SalonProduct = {
   id: string;
@@ -24,7 +27,8 @@ export type SalonProduct = {
 export const productBrands: { id: ProductBrand | "all"; label: string }[] = [
   { id: "all", label: "Todos" },
   { id: "avvyna", label: "AVYNA" },
-  { id: "il-salone", label: "Il Salone Milano" },
+  { id: "pravana", label: "Pravana" },
+  { id: "tec-italy", label: "Tec Italy" },
   { id: "el-barbaro", label: "El Bárbaro" },
 ];
 
@@ -70,14 +74,44 @@ export const salonProducts: SalonProduct[] = [
     image: avvynaAnqoos,
   },
   {
-    id: "il-salone-avvyna",
-    brand: "il-salone",
-    brandLabel: "Il Salone Milano",
-    title: "Colección Bond Rebuilder",
+    id: "pravana-tintes",
+    brand: "pravana",
+    brandLabel: "Pravana",
+    title: "Tintes Pravana",
     description:
-      "Línea legendaria de Alfaparf Group: aceite, mascarilla y shampoo que reconstruyen la fibra capilar desde el interior.",
-    highlights: ["Olio Bond Rebuilder", "Maschera Bond", "Shampoo Bond"],
-    image: ilSaloneAvvyna,
+      "Color profesional de alta fidelidad para lograr tonos intensos, luminosos y de larga duración, con sistemas de cuidado que protegen la fibra capilar.",
+    highlights: ["Color profesional", "Perfect Blonde", "Intense Therapy"],
+    image: pravanaTintes,
+  },
+  {
+    id: "tec-italy-hidratacion",
+    brand: "tec-italy",
+    brandLabel: "Tec Italy",
+    title: "Hidratación Profunda",
+    description:
+      "Tratamientos de hidratación profunda para cabellos procesados: revitalizan, sellan y aportan brillo sin resecar la hebra.",
+    highlights: ["Balsami Presto", "Silk System Shine", "Gellini Styling"],
+    image: tecItalyHidratacion,
+  },
+  {
+    id: "tec-italy-aceite",
+    brand: "tec-italy",
+    brandLabel: "Tec Italy",
+    title: "Essential Oil Treatment",
+    description:
+      "Aceite concentrado con argán, macadamia y buriti para finalizar, nutrir y dar luminosidad a cabellos tratados o dañados.",
+    highlights: ["Argan Oil", "Macadamia Oil", "Buriti Oil"],
+    image: tecItalyAceite,
+  },
+  {
+    id: "tec-italy-silk-system",
+    brand: "tec-italy",
+    brandLabel: "Tec Italy",
+    title: "Silk System Shine Styling",
+    description:
+      "Serum leave-in que aporta brillo, suavidad y acabado sedoso; ideal para finalizar peinados en cabellos tratados o con frizz.",
+    highlights: ["Brillo y suavidad", "Leave-in", "Animal test-free"],
+    image: tecItalySilkSystem,
   },
   {
     id: "el-barbaro",

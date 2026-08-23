@@ -3,7 +3,7 @@
  * Filtro dinámico por marca con animación al cambiar categoría.
  */
 import { useMemo, useState, type ComponentType } from "react";
-import { Droplets, Leaf, Sparkles } from "lucide-react";
+import { Droplets, FlaskConical, Leaf, Palette } from "lucide-react";
 import {
   productBrands,
   salonProducts,
@@ -15,7 +15,8 @@ import { cn } from "@/lib/utils";
 
 const brandIcons: Record<ProductBrand, ComponentType<{ size?: number; className?: string }>> = {
   avvyna: Droplets,
-  "il-salone": Sparkles,
+  pravana: Palette,
+  "tec-italy": FlaskConical,
   "el-barbaro": Leaf,
 };
 
